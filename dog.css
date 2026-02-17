@@ -1,0 +1,100 @@
+*{
+    background-color: white;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    gap: 0.2em;
+    font-size: 5em;
+    justify-content: center;
+    color: black;
+}
+
+
+
+.para{
+    position: relative;
+    margin-left: 2em;
+    margin-top: 3em;
+    width: 15em;
+    word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 1em;
+    z-index: 2;
+    background-color: transparent;
+
+}
+
+.picture1 img{
+    position: relative;
+    z-index: 1;
+    height: 40em;
+    margin-left: 10em;
+    margin-top: -3em;
+}
+
+.para2{
+    word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 1em;
+    margin-left: 35em;
+    margin-top: -42em;
+}
+
+
+.dog2 img{
+    position: relative;
+    height: 30em;
+    margin-top: 3em;
+    margin-left:30em ;
+    z-index: 3;
+    filter: grayscale(100);
+}
+
+.dog6 img{
+    position: relative;
+    z-index: 4;
+    margin-top: -8em;
+    background-color: transparent;
+    margin-left: 23em;
+    height: 20em;
+
+}
+
+.dog4 img{
+    position: absolute;
+    height: 40em;
+    margin-top: -45em;
+    margin-left: 50em;
+
+}
+
+.paw img{
+    position: absolute;
+    height: 10em;
+    margin-left: 45em;
+    margin-top: -13em;
+    z-index: 5;
+    background: transparent;
+}
+
+.para3{
+    word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 1em;
+    width: 15em;
+    margin-left: 75em;
+    margin-top: -13em;
+}
+
+.dog1 img{
+    position: absolute;
+    height: 25em;
+    margin-left: 70em;
+    margin-top: -36em;
+}

@@ -1,0 +1,142 @@
+*{
+    background-color: white;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+
+}
+ 
+
+.container{
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    font-size: 5em;
+    gap: 0.5em;
+    justify-content: center;
+     color: rgb(243, 120, 141);
+     background-color: transparent;
+
+}
+
+.perfume img{
+    background-color: transparent;
+    height: 40em;
+    display: block;
+    margin-left: auto;   /* Auto margins center it */
+  margin-right: auto;
+  margin-top: 2em;
+  z-index: 1;
+}
+
+.line{
+    position: absolute;
+    height: 0.1em;
+    width: 15em;
+    margin-top: 10em;
+    margin-left: 25em;
+    background-color:rgb(243, 120, 141);
+
+}
+
+.para{
+    position: absolute;
+     word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 1em;
+    width: 20em;
+    margin-left: 3em;
+    margin-top: 8em;
+}
+
+.highlight{
+    position: absolute;
+     word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 1em;
+     width: 20em;
+    margin-left: 3em;
+    margin-top: 11.5em;
+    color: rgb(243, 120, 141);
+}
+
+.lines{
+    position: absolute;
+    height: 0.1em;
+    width: 15em;
+    margin-left: 55em;
+    background-color:rgb(243, 120, 141);
+    margin-top: -30em;
+
+}
+
+.para2{
+    position: relative;
+     word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 1em;
+    width: 20em;
+    margin-left: 72em;
+    margin-top: -31em;
+}
+
+.highlight2{
+    position: relative;
+     word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 1em;
+    width: 20em;
+    margin-left:72em ;
+    color: rgb(243, 120, 141);
+}
+
+.line2{
+    height: 0.1em;
+    width: 10em;
+     background-color:rgb(243, 120, 141);
+     margin-top: 10em;
+     margin-left: 30em;
+}
+
+.para3{
+      word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 0.9em;
+    width: 25em;
+    margin-left: 7em;
+    margin-top: -6em;
+}
+
+.line3{
+   height: 0.1em;
+    width: 12em;
+     background-color:rgb(243, 120, 141);
+     margin-left: 55em;
+}
+
+.para4{
+     word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 0.9em;
+    width: 20em;
+    margin-left: 77em;
+    margin-top: -10em;
+}
+
+.highlight3{
+    word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 0.9em;
+     color: rgb(243, 120, 141);
+      width: 25em;
+      margin-left: 7em;
+}
+
+.highlight4{
+     word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    font-size: 0.9em;
+    width: 20em;
+    margin-left: 77em;
+    color:rgb(243, 120, 141) ;
+}

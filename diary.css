@@ -1,0 +1,102 @@
+*{
+    background-color: white;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    font-size: 5em;
+    justify-content: center;
+    margin-top: 1em;
+    color: black;
+    gap: 0.5em;
+
+}
+
+.dear{
+    display: flex;
+    flex-direction: row;
+    letter-spacing: 0.2em;
+}
+
+.diary{
+    display: flex;
+    flex-direction: row;
+     letter-spacing: 0.2em;
+}
+
+.picture{
+    
+    height: 100vh;
+    margin-top: 2em;
+    
+}
+.picture img{
+    height: 25em;
+    margin-top: 5em;
+    filter: grayscale(100%);
+    transform: rotate(-5deg);
+    margin-left: 8em;
+    border: 2px black solid;
+}
+
+.picture1 img{
+    height: 25em;
+    margin-top: -23em;
+    margin-left: 11em;
+     transform: rotate(5deg);
+     filter: grayscale(100%);
+     border: 2px black solid;
+}
+
+.para{
+    color: black;
+    margin-top: -50em;
+    width: 42em;
+    margin-left: 46em;
+}
+
+.title{
+    font-size: 2em;
+    word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    color: black;
+}
+
+.bigpara{
+    word-spacing: 0.1em;
+    letter-spacing: 0.1em;
+}
+
+.quote{
+    color: white;
+    margin-left:48em;
+    color: black;
+    margin-top: 2em;
+    width: 45em;
+    margin-top: 3em;
+}
+
+.quote1{
+    font-size: 3em;
+}
+
+.quote2{
+    font-size: 9.5em;
+    letter-spacing: 0.1em;
+}
+
+.para2{
+    color: black;
+      width: 38em;
+       margin-left: 48em;
+       word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+    margin-top: 1.5em;
+
+}
+

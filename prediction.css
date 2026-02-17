@@ -1,0 +1,45 @@
+*{
+    background-color: none;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+.container{
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+}
+
+.my{
+   gap: 0.2em;
+    font-size: 5em;
+    transform: rotate(2deg);
+
+}
+
+.prediction{
+    gap: 0.2em;
+    font-size: 5em;
+     transform: rotate(-2deg);
+}
+
+.list{
+     gap: 0.2em;
+    font-size: 5em;
+     transform: rotate(2deg);
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2em;
+    margin: 5em;
+
+}
+
+.one{
+    margin-bottom: 2em;
+    border: 1px black solid;
+}

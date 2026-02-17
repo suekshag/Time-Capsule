@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="music.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="shut">
+        <b>S</b>
+        <div>h</div>
+          <div>u</div>
+        <div>t</div>
+        </div>
+
+        <div class="up">
+        <b>U</b>
+        <div>p</div>
+        </div>
+
+        <div class="and">
+        <div>a</div>
+        <div>n</div>
+        <div>d</div>
+        </div>
+
+        <div class="dance">
+        <b>D</b>
+        <div>a</div>
+        <div>n</div>
+        <div>c</div>
+        <div>e</div>
+        </div>
+    </div>
+
+    <div class="poster">
+        
+        <img src="https://i.pinimg.com/736x/de/dd/57/dedd57c6d6faa7e36b28d1ed72ebebc5.jpg" alt="">
+        <div class="lyric"><img src="https://i.pinimg.com/736x/82/1e/aa/821eaaa1988a7ed28af88e6f0d5b5243.jpg" alt=""></div>
+        <img src="https://i.pinimg.com/736x/f6/6b/8a/f66b8a967d16a86431aaa15d7c4c8a75.jpg" alt="">
+    </div>
+
+    <audio class="song" loop>
+        <source src="WALK THE MOON - Shut Up and Dance (Official Video).mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="controls">
+        <button onclick="playMusic()">Start Music</button>
+        <button onclick="stopMusic()">Stop Music</button>
+    </div>
+
+    <script>
+        const music = document.querySelector(".song");
+
+        function playMusic() {
+            music.play();
+        }
+
+        function stopMusic() {
+            music.pause();
+            music.currentTime = 0;
+        }
+    </script>
+
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,97 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+
+
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 0.2em;
+    font-size: 5em;
+    justify-content: center;
+    margin-top: 1em;
+    color: black;
+
+}
+
+.para{
+    width: 32em;
+    word-spacing: 0.2em;
+    margin-left: 4em;
+    letter-spacing: 0.1em;
+    margin-top: -20em;
+    font-size: 1em;
+    
+}
+
+.image img{
+    height: 22em;
+    margin-top: 2em;
+ margin-left: 42em;
+
+}
+
+.tag{
+    display: block;
+    font-size: 2em;
+   text-decoration: underline;
+   margin-bottom: 0.5em;
+}
+
+.pic img{
+    position: relative;
+height: 12em;
+margin-top: -5.5em;
+margin-left: 36em;
+
+}
+
+.coin img{
+    position: relative;
+    height: 10em;
+    margin-left: 4em;
+}
+
+.coin1 img{
+    position: relative;
+    margin-left: 8em;
+    margin-top: -3em;
+}
+
+.coin2 img{
+    position: relative;
+    height:8em ;
+    margin-top:-20em ;
+    z-index: 1em;
+}
+
+.note img{
+    position: relative;
+    margin-top: -25em;
+    z-index: 2em;
+    margin-left: 22em;
+    height: 18em;
+    width: 30em;
+    
+}
+
+
+.para2{
+    width: 30em;
+    word-spacing: 0.2em;
+    margin-left: 60em;
+    letter-spacing: 0.1em;
+    margin-top: -17em;
+    font-size: 1em;
+    
+}
+
+.tag2{
+    display: block;
+    font-size: 2em;
+   text-decoration: underline;
+   margin-bottom: 0.5em;
+}

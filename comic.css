@@ -1,0 +1,93 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+.page{
+    display: flex;
+    flex-direction:row ;
+}
+
+.page img{
+    height: 51em;
+    width: 50em;
+}
+
+.rectangle{
+    position: absolute;
+    height: 45em;
+    width: 20em;
+    background-color: rgb(255, 255, 255);
+    margin: 3em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  
+}
+
+.line{
+    height:0.2em ;
+    background-color: black;
+    width: 16em;
+    margin-top: 3em;
+}
+
+.the{
+    margin-top: 3em;
+    font-size: 1em;
+    letter-spacing: 0.2em;
+}
+
+.tinkle{
+font-size: 5em;
+}
+
+.c{
+    font-size:2em ;
+}
+
+.book{
+    font-size: 1.5em;
+    letter-spacing: 0.1em;
+    margin-top: 0.3em;
+
+}
+
+.of{
+    margin-top: 2em;
+    font-size: 1em;
+    letter-spacing: 0.2em; 
+}
+
+.my{
+    font-size: 2em;
+}
+
+.childhood{
+    font-size: 2em;
+    margin-bottom: 1em;
+}
+
+.para{
+    padding: 3em 4em;
+    text-align: center;
+    font-size: 0.8em;
+    word-spacing: 0.2em;
+    letter-spacing: 0.1em;
+
+}
+
+.lines{
+    height:0.1em ;
+    background-color: black;
+    width: 16em;
+}
+
+.line{
+    height:0.2em ;
+    background-color: black;
+    width: 16em;
+
+}
